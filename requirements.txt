@@ -1,0 +1,23 @@
+# Core dependencies
+langchain>=0.2.0
+langchain-community>=0.4.0
+langchain-experimental>=0.0.50  # עבור SemanticChunker
+langchain-huggingface>=0.0.1
+langchain-chroma>=0.1.0
+chromadb==0.4.18
+sentence-transformers>=2.3.0
+# Note: sentence-transformers includes torch as a dependency
+# For CUDA support, install: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+# PDF processing
+# pypdf2==3.0.1  # הוחלף ב-pdfplumber
+pdfplumber>=0.11.0  # טעינת PDF משופרת
+python-docx==1.1.0  # נשמור גם כגיבוי
+# unstructured - חבילה מקצועית לעיבוד מסמכים (אופציונלי, דורש תלויות נוספות)
+# unstructured[pdf]>=0.12.0
+# unstructured[docx]>=0.12.0
+
+# Utilities
+python-dotenv==1.0.0
+tqdm==4.66.1
+
